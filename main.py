@@ -22,7 +22,7 @@ from typing import Optional
 
 # --- DOMAIN CONFIG ---
 SITE_URL = "https://fbgsms.com"
-APK_URL = "https://github.com/csbgheadoffice00-netizen/fbg-production-build/releases/download/v1.3.1/app-release.4.apk"
+APK_URL = "https://github.com/csbgheadoffice00-netizen/fbg-production-build/releases/download/v1.3.2/app-release.apk"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 app = FastAPI()
